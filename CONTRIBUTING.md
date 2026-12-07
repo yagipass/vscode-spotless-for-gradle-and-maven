@@ -8,6 +8,8 @@ Without Nix, install Node.js 26, pnpm, JDK 21 and Maven; `pnpm test:integration`
 
 Then, with or without Nix, run `pnpm install`.
 
+pnpm in nixpkgs lags behind, so `nix/pnpm.nix` installs the official release binaries at the version of `packageManager` in `package.json`. To change the version, edit `packageManager`, replace each hash in `nix/pnpm.nix` with the one `nix store prefetch-file https://github.com/pnpm/pnpm/releases/download/v<version>/pnpm-<asset>.tar.gz` prints, and run `pnpm install` so that `pnpm-lock.yaml` records the new version, or CI's `pnpm install --frozen-lockfile` fails.
+
 ## Build and test
 
 | Command                                                                | Purpose                                                                                                                          |

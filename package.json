@@ -80,7 +80,7 @@
   "engines": {
     "vscode": "^1.100.0"
   },
-  "packageManager": "pnpm@12.9.0",
+  "packageManager": "pnpm@12.26.0",
   "capabilities": {
     "untrustedWorkspaces": {
       "supported": false,

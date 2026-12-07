@@ -41,6 +41,7 @@
         }:
         let
           jdk = pkgs.jdk21;
+          pnpm = pkgs.callPackage ./nix/pnpm.nix { };
           fixtures = "^test/integration/fixtures/";
           mvnd103 = {
             aarch64-darwin = {
@@ -144,7 +145,10 @@
           devShells.default = pkgs.mkShellNoCC {
             packages = [
               pkgs.nodejs_26
-              pkgs.pnpm
+              (lib.warnIf (lib.versionAtLeast pkgs.pnpm.version pnpm.version)
+                "nixpkgs has caught up with pnpm ${pnpm.version}: use pkgs.pnpm and delete nix/pnpm.nix"
+                pnpm
+              )
               jdk
               (pkgs.maven.override { jdk_headless = jdk; })
               pkgs.mvnd
