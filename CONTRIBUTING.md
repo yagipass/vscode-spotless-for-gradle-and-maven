@@ -8,7 +8,7 @@ Without Nix, install Node.js 26, pnpm, JDK 21 and Maven; `pnpm test:integration`
 
 Then, with or without Nix, run `pnpm install`.
 
-pnpm in nixpkgs lags behind, so `nix/pnpm.nix` installs the official release binaries at the version of `packageManager` in `package.json`. To change the version, edit `packageManager`, replace each hash in `nix/pnpm.nix` with the one `nix store prefetch-file https://github.com/pnpm/pnpm/releases/download/v<version>/pnpm-<asset>.tar.gz` prints, and run `pnpm install` so that `pnpm-lock.yaml` records the new version, or CI's `pnpm install --frozen-lockfile` fails.
+pnpm in nixpkgs lags behind, so `nix/pnpm.nix` installs the official release binaries at the version of `packageManager` in `package.json`. Every Monday, `pnpm.yml` opens a pull request that moves it to the newest release that is 7 days old. To move to another version now, run `gh workflow run pnpm.yml --ref main -f version=<version>`.
 
 ## Build and test
 
@@ -67,4 +67,4 @@ This needs the "Allow GitHub Actions to create and approve pull requests" settin
 
 The repository settings, labels, rulesets, Actions permissions, and environments are managed with [gh-infra](https://github.com/babarot/gh-infra) in `.github/infra.yml`. To change them, edit the file, review the difference with `gh infra plan .github/infra.yml`, and apply it with `gh infra apply .github/infra.yml`. Applying needs admin access to the repository.
 
-Secrets, including those of an environment, code scanning, and secret scanning are not managed by gh-infra. Change them in the repository settings on GitHub.
+Secrets, including those of an environment, code scanning, and secret scanning are not managed by gh-infra. Change them in the repository settings on GitHub. The `Update` environment needs the secrets `UPDATE_APP_CLIENT_ID` and `UPDATE_APP_PRIVATE_KEY`, the client ID and a private key of a GitHub App installed on the repository with read and write access to contents and pull requests. `pnpm.yml` opens its pull requests as that App, so that CI runs on them.
