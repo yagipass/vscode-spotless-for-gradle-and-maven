@@ -40,9 +40,9 @@
     "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.2",
     "ovsx": "^1.4.0",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.94.0",
-    "oxlint-tsgolint": "^7.0.2008",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "typescript": "~7.0.2",
     "vitest": "^5.1.2"
   },
@@ -80,7 +80,7 @@
   "engines": {
     "vscode": "^1.100.0"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.27.0",
   "capabilities": {
     "untrustedWorkspaces": {
       "supported": false,
