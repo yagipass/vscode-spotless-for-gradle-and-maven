@@ -1,5 +1,41 @@
 # Changelog
 
+## [v1.0.4](https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/compare/v1.0.3...v1.0.4) - 2026-12-25
+
+### Dependencies
+- build(deps): bump org.apache.maven:maven-core from 3.10.1 to 3.10.2 in /inject/maven by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/185
+- build(deps): bump actions/setup-java from 6.2.0 to 6.3.0 in the actions group by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/187
+- build(deps-dev): bump @vscode/vsce from 4.1.0 to 4.1.1 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/190
+- build(deps-dev): bump vitest from 5.1.0 to 5.1.1 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/189
+- build(deps-dev): bump oxfmt from 0.78.0 to 0.79.0 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/188
+- build(deps-dev): bump oxlint from 1.93.0 to 1.94.0 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/186
+- build(deps): bump cachix/install-nix-action from 31.11.5 to 32.1.0 in the actions group by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/193
+- build(deps-dev): bump oxlint-tsgolint from 7.0.2007 to 7.0.2008 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/196
+- build(deps-dev): bump vitest from 5.1.1 to 5.1.2 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/195
+- build(deps-dev): bump oxfmt from 0.79.0 to 0.80.0 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/194
+- build(deps): bump cross-spawn from 7.0.6 to 7.1.2 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/197
+- build(deps): bump actions/setup-node from 7.1.0 to 7.2.0 in the actions group by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/206
+- build(deps-dev): bump oxfmt from 0.80.0 to 0.81.0 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/205
+- build(deps-dev): bump oxlint-tsgolint from 7.0.2008 to 7.0.2009 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/203
+- build(deps-dev): bump oxlint from 1.94.0 to 1.96.0 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/204
+- build(nix): bump pnpm from 12.26.0 to 12.27.0 by @yagipass-dependencies-updater[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/209
+- build(deps): bump the flake-inputs group across 1 directory with 4 updates by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/207
+- build(deps-dev): bump oxfmt from 0.81.0 to 0.82.0 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/213
+- build(deps-dev): bump @vscode/test-cli from 0.0.15 to 0.0.16 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/212
+- build(deps): bump org.apache.maven:maven-core from 3.10.2 to 3.10.3 in /inject/maven by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/210
+- build(deps-dev): bump oxlint from 1.96.0 to 1.97.0 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/211
+- build(deps): bump vite from 8.3.6 to 8.4.4 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/214
+- build(nix): bump pnpm from 12.27.0 to 12.29.0 by @yagipass-dependencies-updater[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/215
+- build(deps): bump nixpkgs from `5845f98` to `0826434` in the flake-inputs group by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/220
+- build(deps): bump the actions group with 2 updates by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/222
+- build(deps-dev): bump @vscode/test-electron from 3.1.0 to 4.0.0 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/219
+- build(deps-dev): bump oxlint from 1.97.0 to 1.98.0 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/217
+- build(deps-dev): bump oxfmt from 0.82.0 to 0.83.0 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/218
+- build(deps-dev): bump ovsx from 1.4.0 to 1.5.0 by @dependabot[bot] in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/221
+### Other Changes
+- build(nix): install pnpm 12.26.0 from its release binaries by @yagipass in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/200
+- ci: update pnpm weekly with a pull request from a GitHub App by @yagipass in https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/pull/201
+
 ## [v1.0.3](https://github.com/yagipass/vscode-spotless-for-gradle-and-maven/compare/v1.0.2...v1.0.3) - 2026-11-24
 
 ### Bug Fixes
