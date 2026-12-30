@@ -133,10 +133,10 @@
               };
             };
 
-            jactionlint = {
+            arbitre = {
               enable = true;
-              package = pkgs.jactionlint;
-              entry = "${lib.getExe pkgs.jactionlint} --shellcheck=${lib.getExe pkgs.shellcheck} --pyflakes=${lib.getExe pkgs.python3Packages.pyflakes}";
+              package = pkgs.arbitre;
+              entry = "${lib.getExe pkgs.arbitre} --shellcheck=${lib.getExe pkgs.shellcheck} --pyflakes=${lib.getExe pkgs.python3Packages.pyflakes}";
               files = "^\\.github/|(^|/)action\\.ya?ml$";
               pass_filenames = false;
             };
